@@ -1,0 +1,591 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+
+*body {
+  background-color: black !important;
+  // overflow: hidden;
+}
+
+.navbar {
+  width: 95%;
+  margin-left: 2rem;
+  height: 100px;
+  margin-top: 0;
+
+  .nav-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .menu img {
+    height: 21px;
+  }
+  .logo img {
+    height: 30px;
+    margin-left: 30px;
+  }
+  .nav-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .nav-btn {
+    margin-right: 2rem;
+  }
+  .msl {
+    width: 230px;
+    height: 50px;
+    color: white;
+    font-weight: 700;
+    background-color: #7a00e6;
+    border-radius: 39px;
+    border: 2px solid #000;
+  }
+  .nav-profile img {
+    height: 28px;
+  }
+
+  // now fix media queries
+  @media screen and (max-width: 768px) {
+    // fix navbar width here
+    width: 90%; // 👈 shrink navbar
+    margin-left: 1rem; // 👈 optional, shrink margin too
+
+    .menu img {
+      height: 15px;
+    }
+    .logo img {
+      height: 20px;
+      display: none;
+    }
+    .msl {
+      width: 100px;
+      font-size: 8px;
+      height: 20px;
+      margin-right: -20px;
+    }
+    .nav-profile img {
+      height: 20px;
+    }
+  }
+}
+
+.Hero {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  .hero-left {
+    margin-left: 20px;
+    width: 50%;
+
+    .hero-heading {
+      color: white;
+      font-family: "Open Sans", sans-serif;
+      font-size: 60px;
+      font-weight: 700;
+    }
+    .sub-heading {
+      color: white;
+      font-family: "Open Sans", sans-serif;
+      font-size: 30px;
+      font-weight: 400;
+    }
+    .hero-description {
+      color: white;
+      font-family: "Open Sans", sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+      margin-top: 1rem;
+    }
+    .hero-btn {
+      width: 220px;
+      height: 60px;
+      border-radius: 30px;
+      background-color: transparent;
+      color: white;
+      border: 2px solid white !important;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      margin-top: 23rem;
+      a {
+        text-decoration: none;
+        color: white;
+      }
+    }
+    .hero-btn span img {
+      margin-left: 5px;
+      height: 7px;
+    }
+  }
+  .hero-right {
+    width: 50%;
+    .nerve {
+      background-image: url(./Media/Background.png);
+      background-size: cover;
+      // margin-right: 5rem;
+      height: 100%;
+      color: white;
+    }
+
+    .neuron {
+      display: flex;
+    }
+
+    .vessel img {
+      z-index: -1;
+      height: 50rem;
+      position: relative;
+      margin-top: -38rem;
+      margin-left: 34rem;
+      // margin-top: ;
+    }
+
+    .neuron img {
+      position: absolute;
+      height: 80rem;
+      width: 70rem;
+      // margin-left: 2rem;
+      margin-left: -23.3rem;
+    }
+
+    .tcell {
+      position: relative;
+      margin-top: 3rem;
+      margin-left: 3rem;
+    }
+
+    .tcell-heading {
+      margin-left: -70px;
+      // cursor: pointer;
+    }
+
+    .tcell-heading a {
+      color: white !important;
+      text-decoration: none !important;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      // cursor: pointer ;
+    }
+
+    .tcell img {
+      position: relative;
+      height: 8rem;
+      margin-left: 40px;
+    }
+
+    .microglia {
+      position: relative;
+      margin-top: -6rem;
+      margin-left: 5em;
+    }
+
+    .microglia-heading {
+      margin-left: -180px;
+    }
+
+    .microglia-heading a {
+      color: white;
+      text-decoration: none;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    .microglia img {
+      position: relative;
+      height: 15rem;
+      margin-left: 130px;
+      // margin-right: ;
+    }
+
+    .bcell {
+      margin-top: -60px;
+      margin-left: -60px;
+      position: relative;
+    }
+
+    .bcell img {
+      height: 8rem;
+      position: relative;
+      margin-left: 60px;
+      z-index: 1;
+    }
+
+    .bcell-heading a {
+      position: relative;
+      color: white;
+      text-decoration: none;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      margin-left: -140px;
+    }
+
+    .astrocyte img {
+      height: 14rem;
+      margin-top: -6rem;
+      margin-left: 5rem;
+      // z-index: -99;
+      position: relative;
+    }
+
+    .astrocyte-heading a {
+      margin-left: -140px;
+      color: white;
+      text-decoration: none;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      position: relative;
+    }
+
+    .marcophage {
+      margin-top: -2rem;
+      // z-index: -999;
+    }
+
+    .marcophage img {
+      height: 8rem;
+      margin-left: 6rem;
+    }
+
+    .marcophage-heading a {
+      margin-left: -280px;
+      color: white;
+      text-decoration: none;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      position: relative;
+    }
+
+    .myelin {
+      margin-top: -21rem;
+    }
+
+    .myelin img {
+      height: 45rem;
+      width: 23rem;
+      margin-top: rem;
+      margin-left: 7rem;
+      // z-index: 3;
+      position: relative;
+    }
+
+    .myelin-heading a {
+      margin-left: -240px;
+      color: white;
+      text-decoration: none;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      position: relative;
+    }
+
+    .updown-animation1 {
+      animation-name: infiniteupdown;
+      animation-duration: 3s;
+      animation-delay: 1s;
+      animation-iteration-count: infinite;
+      animation-timing-function: ease;
+      transition: all 0.3s;
+    }
+    @keyframes infiniteupdown {
+      0% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .updown-animation2 {
+      animation-name: infiniteupdown;
+      animation-duration: 3s;
+      animation-delay: 2s;
+      animation-iteration-count: infinite;
+      animation-timing-function: ease;
+      transition: all 0.4s;
+    }
+    @keyframes infiniteupdown {
+      0% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .updown-animation3 {
+      animation-name: infiniteupdown;
+      animation-duration: 3s;
+      animation-delay: 3s;
+      animation-iteration-count: infinite;
+      animation-timing-function: ease;
+      transition: all 0.3s;
+    }
+    @keyframes infiniteupdown {
+      0% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .updown-animation4 {
+      animation-name: infiniteupdown;
+      animation-duration: 3s;
+      animation-delay: 3.5s;
+      animation-iteration-count: infinite;
+      animation-timing-function: ease;
+      transition: all 0.3s;
+    }
+    @keyframes infiniteupdown {
+      0% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .updown-animation5 {
+      animation-name: infiniteupdown;
+      animation-duration: 3s;
+      animation-delay: 2s;
+      animation-iteration-count: infinite;
+      animation-timing-function: ease;
+      transition: all 0.3s;
+    }
+    @keyframes infiniteupdown {
+      0% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-8px);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+  }
+
+  .hero-right {
+    width: 50%;
+    position: relative;
+  }
+
+  .hero-right img {
+    transition: all 0.3s ease-in-out;
+    opacity: 1;
+  }
+
+  .hero-right .tcell-heading:hover ~ img,
+  .hero-right .microglia-heading:hover ~ img,
+  .hero-right .bcell-heading:hover ~ img,
+  .hero-right .astrocyte-heading:hover ~ img,
+  .hero-right .marcophage-heading:hover ~ img,
+  .hero-right .myelin-heading:hover ~ img {
+    opacity: 0.3;
+  }
+
+  .hero-right .tcell-heading:hover + img,
+  .hero-right .microglia-heading:hover + img,
+  .hero-right .bcell-heading:hover + img,
+  .hero-right .astrocyte-heading:hover + img,
+  .hero-right .marcophage-heading:hover + img,
+  .hero-right .myelin-heading:hover + img {
+    opacity: 1;
+    filter: brightness(1.5) drop-shadow(0 0 10px rgba(255, 255, 255, 0.8));
+    transform: scale(1.05);
+  }
+  @media screen and (max-width: 768px) {
+    .Hero {
+      flex-direction: column !important;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-left {
+      margin-left: 20px;
+      .hero-heading {
+        width: max-content;
+        font-size: 25px;
+      }
+
+      .sub-heading {
+        font-size: 15px;
+      }
+
+      .hero-description {
+        font-size: 12px;
+      }
+      .hero-btn {
+        margin-top: 10px;
+        font-size: 12px;
+        width: max-content;
+        height: 25px;
+      }
+    }
+    .hero-right {
+      margin-top: 2rem;
+
+      .nerve {
+        background-position: center;
+      }
+
+      .vessel img,
+      .neuron img,
+      .tcell img,
+      .microglia img,
+      .bcell img,
+      .astrocyte img,
+      .marcophage img,
+      .myelin img {
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+        position: static;
+      }
+    }
+  }
+}
+
+.resources {
+  position: relative;
+  margin-top: 45rem;
+  // margin-top: 9rem;
+  background: rgba(0, 0, 0, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  .resources-item {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+  }
+  .resource-heading {
+    color: #c1c1c1;
+    font-size: 40px;
+    padding-top: 2rem;
+    font-weight: 400;
+    margin-left: 2rem;
+  }
+  .resources-item li {
+    color: white;
+    padding: 1rem;
+    font-size: 20px;
+    font-weight: 400;
+  }
+  .resources-item li:hover {
+    text-decoration: underline;
+  }
+  .content {
+    display: none;
+  }
+  .show-content {
+    display: block;
+  }
+  .tab ul li:hover {
+    cursor: pointer;
+  }
+
+  .cards {
+    width: 95% !important;
+    margin-bottom: 5rem;
+  }
+  .card {
+    width: 25rem !important;
+    height: 28rem !important;
+    border: none !important;
+    height: max-content;
+  }
+
+  .row1 {
+    margin-top: 3rem;
+  }
+  .row2 {
+    margin-top: 4rem;
+  }
+  .news {
+    color: #7a00e6;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    margin-left: -1rem !important;
+    padding-left: 10px;
+  }
+
+  .card-text {
+    margin-left: -1rem;
+    margin-top: 10px;
+    color: #3c4242;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 15px;
+    // padding-bottom: 10px;
+  }
+
+  .card-title {
+    color: #0a1e31;
+    font-family: "Open Sans", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    // padding: 30px;
+  }
+}
+
+.footer {
+  border-top: 3px solid #7a00e6;
+  .foot {
+    width: 95%;
+    height: 120px;
+    margin-left: 2rem;
+    // margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    .reserved {
+      font-family: "Open Sans", sans-serif;
+      font-weight: 400;
+      font-size: 15px;
+    }
+    .foot-items {
+      display: flex;
+      list-style-type: none;
+    }
+    .foot-items li {
+      margin-right: 2rem;
+    }
+    .foot-items li a {
+      text-decoration: none !important;
+      color: white;
+      font-family: "Open Sans", sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+    }
+  }
+}
+
+@media only screen and (max-width: 320px) {
+}
